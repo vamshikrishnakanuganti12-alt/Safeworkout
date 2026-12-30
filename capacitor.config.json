@@ -1,0 +1,11 @@
+{
+  "appId": "com.shouldersafe.training",
+  "appName": "Shoulder-Safe 30-Day",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
